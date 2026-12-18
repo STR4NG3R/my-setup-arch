@@ -1,0 +1,4 @@
+# title: Local AI with Ollama
+# desc: Runs language models locally. The GPU backend is added automatically (CUDA, Vulkan or CPU). Models are downloaded later with: ollama pull <model>.
+# hook: ollama
+# service: ollama.service

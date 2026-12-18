@@ -1,0 +1,6 @@
+[terminal]
+vt = "next"
+
+[default_session]
+command = "tuigreet --time --remember --cmd 'Hyprland --config @HOME@/.config/hypr/hyprland.lua'"
+user = "greeter"

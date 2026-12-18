@@ -1,0 +1,6 @@
+# title: GNOME
+# desc: The GNOME desktop and its apps (the gnome group). Login with GDM.
+# dm: gdm.service
+gnome
+gnome-tweaks
+gdm

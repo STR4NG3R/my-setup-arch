@@ -1,0 +1,7 @@
+# Basic graphical utilities (file manager and GTK theme).
+thunar
+thunar-archive-plugin
+gvfs
+gvfs-mtp
+nm-connection-editor
+adapta-gtk-theme

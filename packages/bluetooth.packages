@@ -1,0 +1,4 @@
+# Only installed when Bluetooth hardware is detected.
+bluez
+bluez-utils
+blueman

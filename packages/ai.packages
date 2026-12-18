@@ -1,0 +1,2 @@
+# Optional local AI: Ollama (CPU). The GPU backend is added from ai-<vendor>.packages.
+ollama

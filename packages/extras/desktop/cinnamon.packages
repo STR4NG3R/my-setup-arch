@@ -1,0 +1,7 @@
+# title: Cinnamon
+# desc: Traditional desktop from Linux Mint. Login with LightDM.
+# dm: lightdm.service
+cinnamon
+gnome-terminal
+lightdm
+lightdm-gtk-greeter

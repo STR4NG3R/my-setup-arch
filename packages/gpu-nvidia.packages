@@ -1,0 +1,6 @@
+# nvidia-open-dkms works with any kernel; GPUs older than Turing need nvidia-580xx-dkms (AUR).
+nvidia-open-dkms
+nvidia-utils
+lib32-nvidia-utils
+linux-headers
+egl-wayland

@@ -1,0 +1,7 @@
+# title: Hyprland (this repo's setup)
+# desc: Tiling Wayland compositor with Waybar, SwayNC, Fuzzel and the dotfiles of this repo. Login with greetd unless another desktop brings its own.
+# lists: hyper gui
+# hook: hyprland
+# dm: greetd.service
+# default: true
+# order: 1

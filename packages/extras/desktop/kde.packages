@@ -1,0 +1,7 @@
+# title: KDE Plasma
+# desc: Full KDE desktop with Dolphin and Konsole. Login with SDDM.
+# dm: sddm.service
+plasma-meta
+konsole
+dolphin
+sddm

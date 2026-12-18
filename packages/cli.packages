@@ -1,0 +1,23 @@
+# Terminal tools, fonts and AstroNvim dependencies.
+fish
+starship
+tmux
+neovim
+ripgrep
+fd
+fzf
+jq
+bat
+tree-sitter-cli
+gcc
+make
+nodejs
+npm
+lazygit
+yazi
+fastfetch
+btop
+playerctl
+ttf-jetbrains-mono-nerd
+noto-fonts
+noto-fonts-emoji

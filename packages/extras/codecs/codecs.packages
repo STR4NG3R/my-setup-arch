@@ -1,0 +1,9 @@
+# title: Audio and video codecs
+# desc: FFmpeg and the GStreamer plugins, used by most players and browsers.
+# default: true
+ffmpeg
+gst-plugins-base
+gst-plugins-good
+gst-plugins-bad
+gst-plugins-ugly
+gst-libav

@@ -1,0 +1,4 @@
+# title: MPD + ncmpcpp
+# desc: Music server with a terminal client (this repo has configs for both). Start it with: systemctl --user enable --now mpd
+mpd
+ncmpcpp

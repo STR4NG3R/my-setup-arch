@@ -1,0 +1,5 @@
+# title: Firefox
+# desc: Mozilla's browser (about 310 MiB). Opened by SUPER+ALT+B in the Hyprland setup.
+# default: true
+# order: 1
+firefox

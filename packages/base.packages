@@ -1,0 +1,17 @@
+# System base. One or more package names per line; "#" starts a comment.
+# The installer decides on its own whether each package comes from pacman (repos) or paru (AUR).
+git
+base-devel
+curl
+wget
+unzip
+man-db
+networkmanager
+udisks2
+xdg-user-dirs
+reflector
+pipewire
+wireplumber
+pipewire-pulse
+pipewire-jack
+pipewire-audio

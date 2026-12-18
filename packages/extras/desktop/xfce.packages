@@ -1,0 +1,7 @@
+# title: XFCE
+# desc: Light classic desktop (xfce4 and xfce4-goodies groups). Login with LightDM.
+# dm: lightdm.service
+xfce4
+xfce4-goodies
+lightdm
+lightdm-gtk-greeter

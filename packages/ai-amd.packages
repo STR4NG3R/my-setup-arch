@@ -1,0 +1,3 @@
+# AMD: Vulkan backend (small, works on most AMD GPUs and iGPUs).
+# For ROCm instead, replace it with ollama-rocm (about 1 GB plus hipblas, supported GPUs only).
+ollama-vulkan

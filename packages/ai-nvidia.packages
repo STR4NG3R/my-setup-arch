@@ -1,0 +1,2 @@
+# NVIDIA: CUDA backend. Pulls the cuda package (several GB).
+ollama-cuda
