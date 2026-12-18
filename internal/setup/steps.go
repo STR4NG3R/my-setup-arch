@@ -47,6 +47,7 @@ func HostTarget(info sysinfo.Info) extras.Target {
 		// manager" is an install-time choice.
 		SkipHooks: map[string]bool{"hyprland": true, "nologin": true},
 		Hooks: map[string]extras.Hook{
+			"sshtui": SSHTUIHook(""),
 			"ollama": func(ctx context.Context, e *engine.Env, _ extras.Option) error {
 				lists, backend := AILists(info)
 				e.Logf("Ollama backend: %s", backend)

@@ -610,6 +610,7 @@ func extrasTarget(c Config, info sysinfo.Info) extras.Target {
 		Root: target,
 		Hooks: map[string]extras.Hook{
 			"hyprland": func(ctx context.Context, e *engine.Env, _ extras.Option) error { return configureHyprland(ctx, e, c) },
+			"sshtui":   setup.SSHTUIHook(target),
 			"ollama": func(ctx context.Context, e *engine.Env, _ extras.Option) error {
 				lists, backend := setup.AILists(info)
 				names, err := pkgfile.Load(e.Assets, lists...)

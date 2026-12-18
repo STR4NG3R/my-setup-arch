@@ -1,0 +1,4 @@
+# title: sshtui
+# desc: tmux-like SSH connection manager: tabs, split panes, saved sessions and encrypted passwords. Installs the latest release from github.com/STR4NG3R/sshtui to /usr/local/bin (checksum verified).
+# hook: sshtui
+wl-clipboard
